@@ -1,0 +1,7 @@
+{
+  "name": "Sorriso Ideal - Clínica Odontológica",
+  "description": "Uma landing page profissional e moderna para clínicas de odontologia, focada em conversão e experiência do paciente.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
